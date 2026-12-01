@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CSE Department Student Portal">
+    <title>CSE Department Portal</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <header>
+        <h1>Department of Computer Science</h1>
+        <nav>
+            <a href="#courses">Courses</a> |
+            <a href="#schedule">Schedule</a> |
+            <a href="#register">Register</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="courses">
+            <h2>Core Subjects</h2>
+            <ul>
+                <li>Web Technologies
+                    <ul>
+                        <li>HTML5 &amp; CSS3</li>
+                        <li>Bootstrap 5</li>
+                    </ul>
+                </li>
+                <li>Structured Programming in C</li>
+            </ul>
+        </section>
+
+        <section id="schedule">
+            <h2>Lab Timings</h2>
+            <table>
+                <tr>
+                    <th>Day</th>
+                    <th>Subject</th>
+                    <th>Time</th>
+                </tr>
+                <tr>
+                    <td>Monday</td>
+                    <td>Web Tech Lab</td>
+                    <td>10:00 AM</td>
+                </tr>
+                <tr>
+                    <td>Wednesday</td>
+                    <td>C Programming Lab</td>
+                    <td>02:00 PM</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="register">
+            <h2>Student Registration</h2>
+            <form>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" required minlength="3">
+
+                <label for="email">College Email:</label>
+                <input type="email" id="email" required>
+
+                <label for="roll">Roll Number (6 digits):</label>
+                <input type="text" id="roll" pattern="[0-9]{6}" required>
+
+                <label for="age">Age:</label>
+                <input type="number" id="age" min="17" max="25" required>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chitkara University</p>
+    </footer>
+</body>
+</html>
