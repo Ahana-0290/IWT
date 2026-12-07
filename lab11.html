@@ -1,0 +1,39 @@
+<!-- Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; color: #222; }
+        nav { background: #1e293b; padding: 14px 24px; }
+        nav a { color: #fff; text-decoration: none; margin-right: 20px; font-weight: bold; }
+        main { max-width: 900px; margin: 24px auto; padding: 20px; background: #fff; border-radius: 8px; }
+        section { margin-bottom: 24px; }
+        .btn { background: #2563eb; color: #fff; border: none; padding: 10px 18px; border-radius: 5px; cursor: pointer; }
+        .feedback { background: #dcfce7; color: #166534; padding: 12px; border-left: 4px solid #16a34a; margin-top: 16px; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#courses">My Courses</a>
+        <a href="#query">Help Desk</a>
+    </nav>
+    <main>
+        <section id="dashboard">
+            <h1>Welcome Back, Student</h1>
+            <p>Attendance: <strong>92%</strong> | Current CGPA: <strong>8.9</strong></p>
+        </section>
+        <section id="query">
+            <h2>Submit Support Query</h2>
+            <form>
+                <p><input type="text" placeholder="Subject" required style="width:100%; padding:8px;"></p>
+                <p><textarea placeholder="Describe your issue..." rows="3" required style="width:100%; padding:8px;"></textarea></p>
+                <button type="submit" class="btn">Submit Ticket</button>
+            </form>
+            <div class="feedback">Status: Portal services are operating normally.</div>
+        </section>
+    </main>
+</body>
+</html>
