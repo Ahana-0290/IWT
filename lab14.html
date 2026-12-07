@@ -1,0 +1,41 @@
+<!-- Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Selectors, Specificity & Inheritance</title>
+    <style>
+        body {
+            font-family: Georgia, serif;
+            color: #334155;
+        }
+        p {
+            color: blue;
+        }
+        .highlight {
+            color: green;
+        }
+        #unique-bio {
+            color: purple;
+        }
+        input[type="email"] {
+            border: 2px solid #2563eb;
+            padding: 6px;
+        }
+        div.card > p.highlight {
+            font-weight: bold;
+            background-color: #fef9c3;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Student Profile: Riya Verma</h1>
+        <p>Styled using element selector (inherited font-family from body).</p>
+        <p class="highlight">Styled using descendant/child combined selector (overrides element selector).</p>
+        <p id="unique-bio" class="highlight">Styled using ID selector (highest specificity among element/class/ID).</p>
+        <label>Contact: <input type="email" value="riya@university.edu"></label>
+    </div>
+</body>
+</html>
