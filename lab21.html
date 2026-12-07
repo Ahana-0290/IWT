@@ -1,0 +1,110 @@
+<!-- Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Responsive Department Mini Project Website">
+    <title>CSE Department Showcase | Mini Project</title>
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <style>
+        .hero {
+            background: linear-gradient(135deg, #0f172a, #1d4ed8);
+            color: #fff;
+            padding: 80px 20px;
+        }
+        .feature-card {
+            transition: transform 0.25s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-6px);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">CUIET CSE</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#labs">Labs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero text-center">
+        <div class="container">
+            <h1 class="display-5 fw-bold">Department of Computer Science &amp; Engineering</h1>
+            <p class="lead">Innovating through Code, Web Technologies, and Research</p>
+            <a href="#contact" class="btn btn-light btn-lg mt-2">Get in Touch</a>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <section id="labs" class="mb-5">
+            <h2 class="text-center mb-4">Core Laboratories</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 feature-card shadow-sm">
+                        <div class="card-body">
+                            <h3 class="h5 card-title">Web Technologies Lab</h3>
+                            <p class="card-text">Hands-on HTML5, CSS3, Bootstrap 5, and responsive UI/UX development.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 feature-card shadow-sm">
+                        <div class="card-body">
+                            <h3 class="h5 card-title">Programming Lab</h3>
+                            <p class="card-text">Algorithmic problem solving and structured programming in C.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 feature-card shadow-sm">
+                        <div class="card-body">
+                            <h3 class="h5 card-title">Cloud &amp; Deployment Lab</h3>
+                            <p class="card-text">Version control with Git, GitHub Pages deployment, and web auditing.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="bg-light p-4 rounded border">
+            <h2>Contact Department</h2>
+            <form>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label for="cname" class="form-label">Name</label>
+                        <input type="text" id="cname" class="form-control" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="cemail" class="form-label">Email</label>
+                        <input type="email" id="cemail" class="form-control" required>
+                    </div>
+                    <div class="col-12">
+                        <label for="cmsg" class="form-label">Message</label>
+                        <textarea id="cmsg" class="form-control" rows="3" required></textarea>
+                    </div>
+                    <div class="col-12">
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </div>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">&copy; 2026 Chitkara University | Deployed on GitHub Pages</p>
+    </footer>
+
+    <script src="https://jsdelivr.net"></script>
+</body>
+</html>
