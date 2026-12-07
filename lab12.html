@@ -1,0 +1,55 @@
+<!-- Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessible Student Portal</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #111; }
+        a:focus, button:focus, input:focus { outline: 3px solid #d97706; outline-offset: 2px; }
+        .skip-link { position: absolute; left: -999px; }
+        .skip-link:focus { position: static; background: #000; color: #fff; padding: 8px; }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header>
+        <img src="https://placeholder.com" alt="Chitkara University Official Logo">
+        <nav aria-label="Primary Navigation">
+            <ul>
+                <li><a href="#profile">Student Profile</a></li>
+                <li><a href="#feedback-form">Feedback Form</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="profile">
+            <h1>Accessible Student Portal</h1>
+            <p>All controls support full keyboard navigation and screen readers.</p>
+        </section>
+
+        <section id="feedback-form">
+            <h2>Course Feedback</h2>
+            <form>
+                <div>
+                    <label for="student-name">Full Name (Required):</label><br>
+                    <input type="text" id="student-name" name="student-name" required aria-required="true">
+                </div>
+                <br>
+                <div>
+                    <label for="student-email">University Email:</label><br>
+                    <input type="email" id="student-email" name="student-email" aria-describedby="email-help">
+                    <small id="email-help">We will never share your institutional email.</small>
+                </div>
+                <br>
+                <button type="submit">Submit Feedback</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 University Accessibility Initiative</p>
+    </footer>
+</body>
+</html>
