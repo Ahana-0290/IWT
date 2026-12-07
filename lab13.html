@@ -1,0 +1,37 @@
+<!-- Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Inline, Internal, and External CSS</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 16px;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        .internal-box {
+            font-size: 1.25rem;
+            line-height: 1.6;
+            letter-spacing: 0.5px;
+            text-transform: capitalize;
+            color: rgb(15, 118, 110);
+            border-left: 4px solid #0f766e;
+            padding-left: 12px;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="color: #b91c1c; text-align: center; text-decoration: underline;">
+        Heading Styled with Inline CSS
+    </h1>
+    <p class="internal-box">
+        This paragraph demonstrates internal CSS using rem units, RGB colors, and typography properties.
+    </p>
+    <p id="external-demo" style="background-color: rgba(37, 99, 235, 0.1); padding: 1em;">
+        External stylesheet linked via &lt;link rel="stylesheet" href="styles.css"&gt;.
+    </p>
+</body>
+</html>
